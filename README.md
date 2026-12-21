@@ -1,35 +1,50 @@
-# Eng4Kor
+# Eng4Kor Documentation
 
-Practical English learning resources for Korean learners.
+Source repository for the Eng4Kor English learning and training website for Korean learners.
 
-## Local development
+## Project structure
 
-1. Install Python 3.11 or later.
-2. Create and activate a virtual environment.
-3. Install dependencies:
+- `mkdocs.yml` — site configuration, theme, and navigation
+- `docs/` — Markdown source files published on the website
+- `docs/assets/` — images and other documentation assets
+- `requirements.txt` — Python build dependencies
+- `.github/workflows/deploy.yml` — automatic GitHub Pages build and deployment
+- `CNAME` — custom domain configuration for `eng4kor.com`
 
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
+## Local preview
 
-4. Start the local documentation server:
+Install the project dependencies:
 
-   ```bash
-   python -m mkdocs serve
-   ```
+```bash
+python -m pip install -r requirements.txt
+```
 
-5. Build the site:
+Start the local documentation server:
 
-   ```bash
-   python -m mkdocs build --strict
-   ```
+```bash
+python -m mkdocs serve
+```
 
-The generated website is written to `site/`. Edit Markdown files in `docs/` and configuration in `mkdocs.yml`; do not edit generated files directly.
+Open the local address shown in the terminal to preview the documentation while editing.
+
+## Build
+
+Build the documentation locally:
+
+```bash
+python -m mkdocs build --strict
+```
+
+The generated website is written to the `site/` directory. Edit the Markdown source files in `docs/` and the site configuration in `mkdocs.yml`; do not edit generated files directly.
 
 ## Publishing
 
-Pushing changes to `main` automatically builds and deploys the documentation to GitHub Pages through GitHub Actions.
+Every push to the `main` branch automatically builds the MkDocs site and deploys the generated website to GitHub Pages through GitHub Actions.
+
+The Markdown files in this repository remain the source of truth. The published website is generated from those files during each deployment.
 
 ## Custom domain
 
-The repository includes a `CNAME` file for `eng4kor.com`. Configure the domain's DNS records to point to GitHub Pages and verify the custom domain under **Settings → Pages**.
+The repository uses `eng4kor.com` as its custom domain. The `CNAME` file records this domain for GitHub Pages.
+
+Configure the domain's DNS records to point to GitHub Pages, then verify the custom domain and HTTPS status under **Settings → Pages**.
