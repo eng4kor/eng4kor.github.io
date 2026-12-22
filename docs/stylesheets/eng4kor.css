@@ -146,6 +146,10 @@ html { scrollbar-gutter: stable; }
   color: var(--ek-teal);
   font-weight: 600;
 }
+.md-nav--primary .md-nav__link[href*="skills/speaking"] {
+  font-size: .66rem;
+  white-space: nowrap;
+}
 
 .md-footer {
   color: var(--md-footer-fg-color);
