@@ -2,9 +2,6 @@ site_name: Eng4Kor
 site_url: https://eng4kor.com/
 site_description: Practical English learning resources for Korean learners.
 site_author: Eng4Kor
-repo_url: https://github.com/eng4kor/eng4kor.github.io
-repo_name: eng4kor/eng4kor.github.io
-edit_uri: edit/main/docs/
 copyright: "&copy; 2026 Eng4Kor. All rights reserved."
 
 docs_dir: docs
@@ -21,7 +18,6 @@ theme:
     - navigation.tracking
     - navigation.footer
     - content.code.copy
-    - content.action.edit
     - toc.follow
     - search.suggest
     - search.highlight
