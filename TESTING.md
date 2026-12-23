@@ -39,11 +39,11 @@ Playwright reports, traces, screenshots, and videos are uploaded when generated 
 ## Verified production baseline
 
 - Validation date: 2026-12-24 (Korea Standard Time)
-- Deployed source commit: `1463a29b834d60c7faa50be9c5cef5cc1b42d875`
-- Deployment workflow run: `51401989608` — successful
-- Playwright workflow run: `51402151340` — successful
+- Deployed source commit: `00b4e784047490bb7dc411487d58992ee50779fe`
+- Deployment workflow run: [`51402771592`](https://github.com/eng4kor/eng4kor.github.io/actions/runs/51402771592) — successful
+- Playwright workflow run: [`51402954711`](https://github.com/eng4kor/eng4kor.github.io/actions/runs/51402954711) — successful
 - Browser: Chromium
-- Result: **3 passed (2.4s)**
+- Result: **3 passed (1.5s)**
 
 The verified checks cover the homepage and primary learning entry point, all four Learning Roadmap stages, and navigation to the Speaking & Conversation page.
 
