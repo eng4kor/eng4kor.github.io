@@ -36,6 +36,17 @@ The browser workflow starts after `Deploy Eng4Kor documentation` completes succe
 
 Playwright reports, traces, screenshots, and videos are uploaded when generated and retained for 14 days.
 
+## Verified production baseline
+
+- Validation date: 2026-12-24 (Korea Standard Time)
+- Deployed source commit: `1463a29b834d60c7faa50be9c5cef5cc1b42d875`
+- Deployment workflow run: `51401989608` — successful
+- Playwright workflow run: `51402151340` — successful
+- Browser: Chromium
+- Result: **3 passed (2.4s)**
+
+The verified checks cover the homepage and primary learning entry point, all four Learning Roadmap stages, and navigation to the Speaking & Conversation page.
+
 ## Failure investigation
 
 1. Identify the failing test and assertion in the Actions log.
