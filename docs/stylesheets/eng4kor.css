@@ -361,3 +361,11 @@ a.ek-card:hover {
 @media screen and (min-width: 761px) {
   .site-mobile-navigation { display: none !important; }
 }
+
+
+/* Make unavailable MkDocs previous/next actions visibly disabled in the mobile bar. */
+.site-mobile-navigation-button:disabled {
+  opacity: .35;
+  cursor: default;
+  pointer-events: none;
+}
