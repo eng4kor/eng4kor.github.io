@@ -1,6 +1,6 @@
 # A Lead or a Leader? Understanding Roles in a Team
 
-[한국어로 읽기](lead-vs-leader.ko.md)
+[English](lead-vs-leader.md){ .md-button .md-button--primary } [Korean](lead-vs-leader.ko.md){ .md-button }
 
 Have you ever wondered whether a **lead** is the same as a **leader**?
 
