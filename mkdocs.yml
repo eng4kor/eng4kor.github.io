@@ -1,11 +1,11 @@
 site_name: Eng4Kor
-site_url: https://eng4kor.com/
+site_url: https://eng4kor.com/en/
 site_description: Practical English learning resources for Korean learners.
 site_author: Eng4Kor
 copyright: "&copy; 2026 Eng4Kor. All rights reserved."
 
 docs_dir: docs
-site_dir: site
+site_dir: site/en
 strict: true
 
 theme:
@@ -59,7 +59,7 @@ nav:
       - English for Work: practice/english-for-work.md
       - Lead vs. Leader:
           - English: practice/lead-vs-leader.md
-          - Korean: practice/lead-vs-leader.ko.md
+          - Korean: https://eng4kor.com/ko/practice/lead-vs-leader/
   - Resources:
       - Learning Resources: resources/index.md
       - About Eng4Kor: resources/about.md

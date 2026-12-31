@@ -1,6 +1,6 @@
 # Lead와 Leader, 팀에서 맡는 역할의 차이
 
-[English](lead-vs-leader.md){ .md-button } [Korean](lead-vs-leader.ko.md){ .md-button .md-button--primary }
+[English](/en/practice/lead-vs-leader/) | [Korean](/ko/practice/lead-vs-leader/)
 
 영어에서 **lead**와 **leader**는 모두 이끄는 사람과 관련된 단어입니다. 그렇다면 두 단어는 같은 뜻일까요?
 
@@ -19,8 +19,6 @@
 동사로 쓰이면 누군가를 이끌거나 안내하고, 어떤 일을 주도한다는 뜻입니다.
 
 직장이나 프로젝트에서 명사로 쓰일 때는 팀이나 프로젝트, 특정 업무 영역을 이끄는 책임을 맡은 사람을 가리킬 수 있습니다.
-
-예를 들면 다음과 같습니다.
 
 - **Team Lead** — 팀을 이끄는 책임을 맡은 사람
 - **Project Lead** — 프로젝트를 이끄는 책임을 맡은 사람
@@ -65,8 +63,6 @@ Leader와 Representative도 구분해서 이해할 필요가 있습니다.
 **Leader**는 그룹을 이끌고 방향을 잡는 사람입니다.
 
 **Representative**는 개인이나 그룹을 대신하여 말하거나 행동하는 사람입니다.
-
-예를 들어 다음과 같습니다.
 
 - The team leader organized the work. — 팀 리더가 업무를 정리하고 조율했습니다.
 - The team representative attended the meeting on behalf of the team. — 팀 대표가 팀을 대신하여 회의에 참석했습니다.
