@@ -4,7 +4,7 @@ site_description: 한국인 학습자를 위한 실용 영어 학습 자료.
 site_author: Eng4Kor
 copyright: "&copy; 2026 Eng4Kor. All rights reserved."
 
-docs_dir: docs-ko
+docs_dir: docs/ko
 site_dir: site/ko
 strict: true
 

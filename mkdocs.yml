@@ -4,7 +4,7 @@ site_description: Practical English learning resources for Korean learners.
 site_author: Eng4Kor
 copyright: "&copy; 2026 Eng4Kor. All rights reserved."
 
-docs_dir: docs
+docs_dir: docs/en
 site_dir: site/en
 strict: true
 
