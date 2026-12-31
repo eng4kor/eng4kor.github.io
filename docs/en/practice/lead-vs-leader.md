@@ -1,7 +1,5 @@
 # A Lead or a Leader? Understanding Roles in a Team
 
-[English](/en/practice/lead-vs-leader/) | [Korean](/ko/practice/lead-vs-leader/)
-
 Have you ever wondered whether a **lead** is the same as a **leader**?
 
 Consider this sentence:
