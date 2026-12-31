@@ -1,0 +1,81 @@
+site_name: Eng4Kor
+site_url: https://eng4kor.com/ko/
+site_description: 한국인 학습자를 위한 실용 영어 학습 자료.
+site_author: Eng4Kor
+copyright: "&copy; 2026 Eng4Kor. All rights reserved."
+
+docs_dir: docs-ko
+site_dir: site/ko
+strict: true
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - content.code.copy
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: 다크 모드로 전환
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: 라이트 모드로 전환
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+extra_css:
+  - /en/stylesheets/eng4kor.css?v=20261225-01
+extra_javascript:
+  - /en/javascripts/mobile-navigation.js?v=20261225-04
+
+nav:
+  - 홈: index.md
+  - 시작하기:
+      - 학습 로드맵: start-here/roadmap.md
+      - 사이트 이용 방법: start-here/how-to-use.md
+  - 영어 능력:
+      - 말하기와 대화: skills/speaking.md
+      - 듣기: skills/listening.md
+      - 읽기: skills/reading.md
+      - 쓰기: skills/writing.md
+  - 실전 영어:
+      - 일상 영어: practice/everyday-english.md
+      - 직장 영어: practice/english-for-work.md
+      - Lead와 Leader: practice/lead-vs-leader.md
+  - 자료:
+      - 학습 자료: resources/index.md
+      - Eng4Kor 소개: resources/about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      title: 이 페이지에서
+      permalink: true
+
+plugins:
+  - search
