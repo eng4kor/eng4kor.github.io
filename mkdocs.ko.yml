@@ -56,7 +56,9 @@ nav:
   - 실전 영어:
       - 일상 영어: practice/everyday-english.md
       - 직장 영어: practice/english-for-work.md
-      - Lead와 Leader: practice/lead-vs-leader.md
+      - Lead vs. Leader:
+          - English: https://eng4kor.com/en/practice/lead-vs-leader/
+          - Korean: practice/lead-vs-leader.md
   - 자료:
       - 학습 자료: resources/index.md
       - Eng4Kor 소개: resources/about.md
