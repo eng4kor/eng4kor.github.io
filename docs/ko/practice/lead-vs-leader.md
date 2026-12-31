@@ -1,7 +1,5 @@
 # Lead와 Leader, 팀에서 맡는 역할의 차이
 
-[English](/en/practice/lead-vs-leader/) | [Korean](/ko/practice/lead-vs-leader/)
-
 영어에서 **lead**와 **leader**는 모두 이끄는 사람과 관련된 단어입니다. 그렇다면 두 단어는 같은 뜻일까요?
 
 다음 문장을 보겠습니다.
